@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Veera Bhadra Sai Charan — Portfolio</title>
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <meta name="description" content="Portfolio of Veera Bhadra Sai Charan — Frontend developer." />
+  </head>
+  <body>
+    <!-- Primary site navigation -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="logo" href="#hero">VBC</a>
+        <nav class="nav" id="nav">
+          <a href="#hero">Home</a>
+          <a href="#about">About</a>
+          <a href="#skills">Skills</a>
+          <a href="#contact">Contact</a>
+        </nav>
+        <button id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation">☰</button>
+      </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main>
+      <section id="hero" class="hero">
+        <div class="container hero-grid">
+          <div class="hero-content">
+            <h1>Hi, I'm Veera Bhadra Sai Charan</h1>
+            <p class="lead">I build clean, responsive web interfaces using HTML, CSS and JavaScript.</p>
+            <div class="hero-ctas">
+              <a class="btn primary" href="#contact">Contact Me</a>
+              <a class="btn ghost" href="#about">Learn More</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <!-- Example card with quick info -->
+            <div class="card">
+              <h3>Student • Developer</h3>
+              <p>College: Nit Patna</p>
+              <p>Branch: Computer Science and engineering</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ABOUT SECTION -->
+      <section id="about" class="section">
+        <div class="container">
+          <h2>About Me</h2>
+          <div class="about-grid">
+            <div class="about-text card">
+              <!-- Replace this paragraph with a longer personal bio if you wish -->
+              <p>
+                I'm a Computer Science student (Roll No: 2506116) studying at Nit Patna. I enjoy building
+                interfaces that are accessible and performant. I focus on clean layouts, smooth interactions,
+                and simple, maintainable code.
+              </p>
+            </div>
+            <div class="about-stats card">
+              <dl>
+                <div>
+                  <dt>College</dt>
+                  <dd>Nit Patna</dd>
+                </div>
+                <div>
+                  <dt>Roll Number</dt>
+                  <dd>2506116</dd>
+                </div>
+                <div>
+                  <dt>Branch</dt>
+                  <dd>Computer Science and engineering</dd>
+                </div>
+              </dl>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SKILLS SECTION -->
+      <section id="skills" class="section">
+        <div class="container">
+          <h2>Skills</h2>
+          <!-- Skills grid will be filled by script.js from a small array -->
+          <div id="skills-grid" class="skills-grid"></div>
+        </div>
+      </section>
+
+      <!-- CONTACT SECTION -->
+      <section id="contact" class="section contact-section">
+        <div class="container">
+          <h2>Contact</h2>
+          <div class="contact-grid">
+            <div class="card contact-card">
+              <h3>Get in touch</h3>
+              <p>Feel free to reach out — I reply to messages about collaboration or questions.</p>
+              <ul class="contact-list">
+                <li>Email: <a href="mailto:veerabhadrasaicharan84@gmail.com">veerabhadrasaicharan84@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/veerabhadrasaicharan" target="_blank" rel="noopener">github.com/veerabhadrasaicharan</a></li>
+                <li>LinkedIn: <a href="" id="linkedin-link">Not provided</a></li>
+              </ul>
+            </div>
+            <form id="contact-form" class="card contact-form" onsubmit="submitContact(event)">
+              <!-- Simple contact form that uses mailto when submitted -->
+              <label>
+                Your name
+                <input type="text" name="name" required />
+              </label>
+              <label>
+                Your email
+                <input type="email" name="email" required />
+              </label>
+              <label>
+                Message
+                <textarea name="message" rows="5" required></textarea>
+              </label>
+              <div class="form-actions">
+                <button type="submit" class="btn primary">Send</button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <p>&copy; <span id="year"></span> Veera Bhadra Sai Charan. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>

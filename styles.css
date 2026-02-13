@@ -1,0 +1,91 @@
+/*
+  styles.css
+  Modern, responsive styles for the portfolio.
+  Uses CSS variables for easy palette adjustments.
+*/
+
+:root{
+  --bg: #0f1724; /* deep navy */
+  --card: #0f1724ff;
+  --muted: #94a3b8;
+  --surface: #0b1220;
+  --accent: #06b6d4; /* aqua */
+  --accent-2: #7c3aed; /* purple */
+  --glass: rgba(255,255,255,0.04);
+  --white: #e6eef8;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,'Helvetica Neue',Arial;
+  background:linear-gradient(180deg,#071129 0%, #071427 60%);
+  color:var(--white);
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+  line-height:1.5;
+}
+
+.container{max-width:1100px;margin:0 auto;padding:2rem}
+
+/* Header */
+.site-header{position:sticky;top:0;backdrop-filter:blur(6px);background:linear-gradient(180deg,rgba(7,18,41,0.6),rgba(7,18,41,0.3));border-bottom:1px solid rgba(255,255,255,0.03);z-index:50}
+.header-inner{display:flex;align-items:center;justify-content:space-between;padding:0.5rem 0}
+.logo{font-weight:700;color:var(--white);text-decoration:none}
+.nav{display:flex;gap:1rem}
+.nav a{color:var(--muted);text-decoration:none;padding:0.5rem;border-radius:6px;transition:all .18s}
+.nav a:hover{color:var(--white);background:var(--glass)}
+.nav-toggle{display:none;background:transparent;border:0;color:var(--white);font-size:1.4rem}
+
+/* Hero */
+.hero{padding:4rem 0}
+.hero-grid{display:grid;grid-template-columns:1fr 320px;gap:2rem;align-items:center}
+.hero-content h1{font-size:2.25rem;margin:0 0 .5rem}
+.lead{color:var(--muted);margin:0 0 1rem}
+.hero-ctas{display:flex;gap:.75rem}
+.btn{display:inline-block;padding:.6rem 1rem;border-radius:10px;text-decoration:none;font-weight:600}
+.btn.primary{background:linear-gradient(90deg,var(--accent),var(--accent-2));color:#061025}
+.btn.ghost{border:1px solid rgba(255,255,255,0.06);color:var(--white);background:transparent}
+
+.hero-card .card{padding:1.25rem;border-radius:12px;background:linear-gradient(180deg,rgba(255,255,255,0.02),rgba(255,255,255,0.01));box-shadow:0 6px 18px rgba(2,6,23,0.6)}
+
+/* Sections */
+.section{padding:3rem 0}
+h2{margin:0 0 1rem;font-size:1.25rem}
+
+.about-grid{display:grid;grid-template-columns:1fr 280px;gap:1rem}
+.card{background:var(--surface);padding:1rem;border-radius:12px;border:1px solid rgba(255,255,255,0.02)}
+.about-text p{color:var(--muted);margin:0}
+
+/* Skills grid */
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:1rem}
+.skill{padding:1rem;border-radius:10px;background:linear-gradient(180deg,rgba(255,255,255,0.02),transparent);border:1px solid rgba(255,255,255,0.03);transition:transform .18s,box-shadow .18s}
+.skill:hover{transform:translateY(-6px);box-shadow:0 10px 30px rgba(2,6,23,0.6)}
+.skill h4{margin:.25rem 0;color:var(--white)}
+.skill p{margin:0;color:var(--muted);font-size:.9rem}
+
+/* Contact layout */
+.contact-grid{display:grid;grid-template-columns:1fr 420px;gap:1rem}
+.contact-list{list-style:none;padding:0;margin:0;color:var(--muted)}
+.contact-list a{color:var(--accent)}
+.contact-form label{display:block;margin-bottom:.75rem}
+.contact-form input,.contact-form textarea{width:100%;padding:.6rem;border-radius:8px;border:1px solid rgba(255,255,255,0.04);background:transparent;color:var(--white)}
+.form-actions{display:flex;justify-content:flex-end}
+
+/* Footer */
+.site-footer{border-top:1px solid rgba(255,255,255,0.02);padding:1rem 0;margin-top:2rem;color:var(--muted)}
+
+/* Responsive */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .about-grid{grid-template-columns:1fr}
+  .contact-grid{grid-template-columns:1fr}
+}
+@media (max-width:720px){
+  .nav{display:none}
+  .nav-toggle{display:block}
+}
+
+/* Small utilities */
+.header-inner a{display:inline-flex;align-items:center}
